@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "declaration": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "isolatedModules": true,
+    /* 1. We removed baseUrl entirely */
+    /* 2. We are using the exact code from your error message */
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "demo-npm-nontifications",
+  "version": "0.1.1",
+  "description": "an attempt to create a npm package that sends notifications",
+  "main": "dist/index.cjs",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup src/index.ts --format esm,cjs --dts-resolve"
+  },
+  "keywords": [],
+  "author": "alvaroaguilera20",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "eslint": "^10.3.0",
+    "prettier": "^3.8.3",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
